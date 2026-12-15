@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "totalDownloads": 109827,
   "packageCount": 39,
   "topPackages": [
@@ -253,59 +253,59 @@
   ],
   "weeklyTrend": [
     {
-      "date": "2026-09-16",
-      "totalDownloads": 100839
+      "date": "2026-09-17",
+      "totalDownloads": 100916
     },
     {
-      "date": "2026-09-23",
-      "totalDownloads": 101452
+      "date": "2026-09-24",
+      "totalDownloads": 101571
     },
     {
-      "date": "2026-09-30",
+      "date": "2026-10-01",
       "totalDownloads": 102173
     },
     {
-      "date": "2026-10-07",
+      "date": "2026-10-08",
       "totalDownloads": 102173
     },
     {
-      "date": "2026-10-14",
+      "date": "2026-10-15",
       "totalDownloads": 102173
     },
     {
-      "date": "2026-10-21",
+      "date": "2026-10-22",
       "totalDownloads": 102173
     },
     {
-      "date": "2026-10-28",
-      "totalDownloads": 105984
+      "date": "2026-10-29",
+      "totalDownloads": 106141
     },
     {
-      "date": "2026-11-04",
-      "totalDownloads": 106782
+      "date": "2026-11-05",
+      "totalDownloads": 106886
     },
     {
-      "date": "2026-11-11",
-      "totalDownloads": 107423
+      "date": "2026-11-12",
+      "totalDownloads": 107449
     },
     {
-      "date": "2026-11-18",
-      "totalDownloads": 107825
+      "date": "2026-11-19",
+      "totalDownloads": 107932
     },
     {
-      "date": "2026-11-25",
-      "totalDownloads": 108781
+      "date": "2026-11-26",
+      "totalDownloads": 109096
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "totalDownloads": 109827
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "totalDownloads": 109827
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "totalDownloads": 109827
     }
   ]
