@@ -1,36 +1,36 @@
 {
-  "asOf": "2026-12-16",
-  "totalDownloads": 115337,
+  "asOf": "2026-12-17",
+  "totalDownloads": 115789,
   "packageCount": 39,
   "topPackages": [
     {
       "id": "CerbiStream",
-      "totalDownloads": 26162,
+      "totalDownloads": 26215,
       "latestVersion": "3.0.1"
     },
     {
       "id": "Cerbi.Governance.Core",
-      "totalDownloads": 19522,
+      "totalDownloads": 19576,
       "latestVersion": "2.2.37"
     },
     {
       "id": "Cerbi.MEL.Governance",
-      "totalDownloads": 13437,
+      "totalDownloads": 13439,
       "latestVersion": "1.4.0"
     },
     {
       "id": "Cerbi.Governance.Runtime",
-      "totalDownloads": 13310,
+      "totalDownloads": 13360,
       "latestVersion": "2.0.44"
     },
     {
       "id": "CerbiStream.GovernanceAnalyzer",
-      "totalDownloads": 12840,
+      "totalDownloads": 12841,
       "latestVersion": "1.5.63"
     },
     {
       "id": "CerbiShield.Contracts",
-      "totalDownloads": 7718,
+      "totalDownloads": 7772,
       "latestVersion": "1.4.0"
     },
     {
@@ -57,32 +57,32 @@
   "allPackages": [
     {
       "id": "CerbiStream",
-      "totalDownloads": 26162,
+      "totalDownloads": 26215,
       "latestVersion": "3.0.1"
     },
     {
       "id": "Cerbi.Governance.Core",
-      "totalDownloads": 19522,
+      "totalDownloads": 19576,
       "latestVersion": "2.2.37"
     },
     {
       "id": "Cerbi.MEL.Governance",
-      "totalDownloads": 13437,
+      "totalDownloads": 13439,
       "latestVersion": "1.4.0"
     },
     {
       "id": "Cerbi.Governance.Runtime",
-      "totalDownloads": 13310,
+      "totalDownloads": 13360,
       "latestVersion": "2.0.44"
     },
     {
       "id": "CerbiStream.GovernanceAnalyzer",
-      "totalDownloads": 12840,
+      "totalDownloads": 12841,
       "latestVersion": "1.5.63"
     },
     {
       "id": "CerbiShield.Contracts",
-      "totalDownloads": 7718,
+      "totalDownloads": 7772,
       "latestVersion": "1.4.0"
     },
     {
@@ -151,6 +151,16 @@
       "latestVersion": "1.0.2"
     },
     {
+      "id": "CerbiStream.SqlServer",
+      "totalDownloads": 245,
+      "latestVersion": "3.0.1"
+    },
+    {
+      "id": "CerbiStream.All",
+      "totalDownloads": 231,
+      "latestVersion": "3.0.1"
+    },
+    {
       "id": "Cerbi.Signatures.FedRamp",
       "totalDownloads": 214,
       "latestVersion": "1.0.0"
@@ -201,112 +211,102 @@
       "latestVersion": "1.0.0"
     },
     {
-      "id": "CerbiStream.All",
-      "totalDownloads": 187,
-      "latestVersion": "3.0.1"
-    },
-    {
-      "id": "CerbiStream.SqlServer",
-      "totalDownloads": 187,
-      "latestVersion": "3.0.1"
-    },
-    {
       "id": "Cerbi.Signatures.Ferpa",
       "totalDownloads": 186,
       "latestVersion": "1.0.0"
     },
     {
       "id": "CerbiStream.Azure",
-      "totalDownloads": 125,
-      "latestVersion": "3.0.1"
-    },
-    {
-      "id": "CerbiStream.OpenTelemetry",
-      "totalDownloads": 100,
-      "latestVersion": "3.0.1"
-    },
-    {
-      "id": "CerbiStream.ApplicationInsights",
-      "totalDownloads": 97,
-      "latestVersion": "3.0.1"
-    },
-    {
-      "id": "CerbiStream.Aws",
-      "totalDownloads": 97,
-      "latestVersion": "3.0.1"
-    },
-    {
-      "id": "CerbiStream.Datadog",
-      "totalDownloads": 97,
-      "latestVersion": "3.0.1"
-    },
-    {
-      "id": "CerbiStream.Gcp",
-      "totalDownloads": 97,
+      "totalDownloads": 141,
       "latestVersion": "3.0.1"
     },
     {
       "id": "CerbiStream.RabbitMQ",
-      "totalDownloads": 93,
+      "totalDownloads": 132,
+      "latestVersion": "3.0.1"
+    },
+    {
+      "id": "CerbiStream.OpenTelemetry",
+      "totalDownloads": 116,
+      "latestVersion": "3.0.1"
+    },
+    {
+      "id": "CerbiStream.Gcp",
+      "totalDownloads": 114,
+      "latestVersion": "3.0.1"
+    },
+    {
+      "id": "CerbiStream.ApplicationInsights",
+      "totalDownloads": 113,
+      "latestVersion": "3.0.1"
+    },
+    {
+      "id": "CerbiStream.Aws",
+      "totalDownloads": 113,
+      "latestVersion": "3.0.1"
+    },
+    {
+      "id": "CerbiStream.Datadog",
+      "totalDownloads": 113,
       "latestVersion": "3.0.1"
     }
   ],
   "weeklyTrend": [
     {
-      "date": "2026-09-18",
-      "totalDownloads": 100983
+      "date": "2026-09-19",
+      "totalDownloads": 101020
     },
     {
-      "date": "2026-09-25",
-      "totalDownloads": 101710
+      "date": "2026-09-26",
+      "totalDownloads": 101833
     },
     {
-      "date": "2026-10-02",
+      "date": "2026-10-03",
       "totalDownloads": 102173
     },
     {
-      "date": "2026-10-09",
+      "date": "2026-10-10",
       "totalDownloads": 102173
     },
     {
-      "date": "2026-10-16",
+      "date": "2026-10-17",
       "totalDownloads": 102173
     },
     {
-      "date": "2026-10-23",
-      "totalDownloads": 105310
+      "date": "2026-10-24",
+      "totalDownloads": 105377
     },
     {
-      "date": "2026-10-30",
-      "totalDownloads": 106220
+      "date": "2026-10-31",
+      "totalDownloads": 106343
     },
     {
-      "date": "2026-11-06",
-      "totalDownloads": 106932
+      "date": "2026-11-07",
+      "totalDownloads": 107032
     },
     {
-      "date": "2026-11-13",
+      "date": "2026-11-14",
       "totalDownloads": 107449
     },
     {
-      "date": "2026-11-20",
-      "totalDownloads": 108050
+      "date": "2026-11-21",
+      "totalDownloads": 108185
     },
     {
-      "date": "2026-11-27",
-      "totalDownloads": 109459
+      "date": "2026-11-28",
+      "totalDownloads": 109496
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "totalDownloads": 109827
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "totalDownloads": 109827
     },
     {
-      "date": "2026-12-16",
-      "totalDownloads": 115337
+      "date": "2026-12-17",
+      "totalDownloads": 115789
     }
   ]
 }
