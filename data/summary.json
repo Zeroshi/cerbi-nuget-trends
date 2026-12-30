@@ -1,312 +1,312 @@
 {
-  "asOf": "2026-12-29",
-  "totalDownloads": 118882,
+  "asOf": "2026-12-30",
+  "totalDownloads": 119013,
   "packageCount": 39,
   "topPackages": [
     {
       "id": "CerbiStream",
-      "totalDownloads": 26803,
+      "totalDownloads": 26804,
       "latestVersion": "3.0.1"
     },
     {
       "id": "Cerbi.Governance.Core",
-      "totalDownloads": 19883,
+      "totalDownloads": 19891,
       "latestVersion": "2.2.37"
     },
     {
       "id": "Cerbi.MEL.Governance",
-      "totalDownloads": 13714,
+      "totalDownloads": 13723,
       "latestVersion": "1.4.0"
     },
     {
       "id": "Cerbi.Governance.Runtime",
-      "totalDownloads": 13674,
+      "totalDownloads": 13681,
       "latestVersion": "2.0.44"
     },
     {
       "id": "CerbiStream.GovernanceAnalyzer",
-      "totalDownloads": 13052,
+      "totalDownloads": 13059,
       "latestVersion": "1.5.63"
     },
     {
       "id": "CerbiShield.Contracts",
-      "totalDownloads": 7987,
+      "totalDownloads": 7994,
       "latestVersion": "1.4.0"
     },
     {
       "id": "Cerbi.Serilog.GovernanceAnalyzer",
-      "totalDownloads": 6103,
+      "totalDownloads": 6106,
       "latestVersion": "1.5.0"
     },
     {
       "id": "CerbiShield.Authentication-Shared",
-      "totalDownloads": 3799,
+      "totalDownloads": 3802,
       "latestVersion": "1.3.0"
     },
     {
       "id": "Cerbi.CerbiShield.Contracts",
-      "totalDownloads": 2576,
+      "totalDownloads": 2578,
       "latestVersion": "0.2.0"
     },
     {
       "id": "Cerbi.NLog.GovernanceAnalyzer",
-      "totalDownloads": 1744,
+      "totalDownloads": 1747,
       "latestVersion": "1.6.0"
     }
   ],
   "allPackages": [
     {
       "id": "CerbiStream",
-      "totalDownloads": 26803,
+      "totalDownloads": 26804,
       "latestVersion": "3.0.1"
     },
     {
       "id": "Cerbi.Governance.Core",
-      "totalDownloads": 19883,
+      "totalDownloads": 19891,
       "latestVersion": "2.2.37"
     },
     {
       "id": "Cerbi.MEL.Governance",
-      "totalDownloads": 13714,
+      "totalDownloads": 13723,
       "latestVersion": "1.4.0"
     },
     {
       "id": "Cerbi.Governance.Runtime",
-      "totalDownloads": 13674,
+      "totalDownloads": 13681,
       "latestVersion": "2.0.44"
     },
     {
       "id": "CerbiStream.GovernanceAnalyzer",
-      "totalDownloads": 13052,
+      "totalDownloads": 13059,
       "latestVersion": "1.5.63"
     },
     {
       "id": "CerbiShield.Contracts",
-      "totalDownloads": 7987,
+      "totalDownloads": 7994,
       "latestVersion": "1.4.0"
     },
     {
       "id": "Cerbi.Serilog.GovernanceAnalyzer",
-      "totalDownloads": 6103,
+      "totalDownloads": 6106,
       "latestVersion": "1.5.0"
     },
     {
       "id": "CerbiShield.Authentication-Shared",
-      "totalDownloads": 3799,
+      "totalDownloads": 3802,
       "latestVersion": "1.3.0"
     },
     {
       "id": "Cerbi.CerbiShield.Contracts",
-      "totalDownloads": 2576,
+      "totalDownloads": 2578,
       "latestVersion": "0.2.0"
     },
     {
       "id": "Cerbi.NLog.GovernanceAnalyzer",
-      "totalDownloads": 1744,
+      "totalDownloads": 1747,
       "latestVersion": "1.6.0"
     },
     {
       "id": "Cerbi.CerbiStream.Auth",
-      "totalDownloads": 1616,
+      "totalDownloads": 1617,
       "latestVersion": "1.0.2"
     },
     {
       "id": "Cerbi.Scanner",
-      "totalDownloads": 1046,
+      "totalDownloads": 1049,
       "latestVersion": "1.2.2"
     },
     {
       "id": "Cerbi.Governance.Schemas",
-      "totalDownloads": 728,
+      "totalDownloads": 730,
       "latestVersion": "1.0.2"
     },
     {
       "id": "Cerbi.AspNetCore.Governance",
-      "totalDownloads": 402,
+      "totalDownloads": 403,
       "latestVersion": "1.0.1"
     },
     {
       "id": "Cerbi.Signatures.Audit",
-      "totalDownloads": 381,
+      "totalDownloads": 383,
       "latestVersion": "1.0.2"
     },
     {
       "id": "Cerbi.Signatures.Security",
-      "totalDownloads": 380,
+      "totalDownloads": 382,
       "latestVersion": "1.0.2"
     },
     {
       "id": "CerbiStream.All",
-      "totalDownloads": 331,
+      "totalDownloads": 351,
       "latestVersion": "3.0.1"
     },
     {
       "id": "CerbiStream.SqlServer",
-      "totalDownloads": 310,
+      "totalDownloads": 313,
       "latestVersion": "3.0.1"
     },
     {
       "id": "Cerbi.GovernanceAnalyzer",
-      "totalDownloads": 295,
+      "totalDownloads": 297,
       "latestVersion": "1.0.0"
     },
     {
       "id": "Cerbi.Serilog.Governance",
-      "totalDownloads": 286,
+      "totalDownloads": 288,
       "latestVersion": "1.3.0"
     },
     {
       "id": "Cerbi.Signatures.Api",
-      "totalDownloads": 266,
+      "totalDownloads": 268,
       "latestVersion": "1.0.2"
     },
     {
       "id": "Cerbi.Signatures.FedRamp",
-      "totalDownloads": 223,
+      "totalDownloads": 224,
       "latestVersion": "1.0.0"
     },
     {
       "id": "Cerbi.Signatures.Gdpr",
-      "totalDownloads": 215,
+      "totalDownloads": 217,
       "latestVersion": "1.0.0"
     },
     {
       "id": "Cerbi.Signatures.Iso27001",
-      "totalDownloads": 214,
+      "totalDownloads": 215,
       "latestVersion": "1.0.0"
     },
     {
       "id": "Cerbi.Signatures.Pci",
-      "totalDownloads": 211,
+      "totalDownloads": 213,
       "latestVersion": "1.0.0"
     },
     {
       "id": "Cerbi.Signatures.Financial",
-      "totalDownloads": 208,
+      "totalDownloads": 210,
       "latestVersion": "1.0.0"
     },
     {
       "id": "Cerbi.Signatures.Hipaa",
-      "totalDownloads": 207,
+      "totalDownloads": 210,
       "latestVersion": "1.0.0"
     },
     {
       "id": "Cerbi.Signatures.Pipeda",
-      "totalDownloads": 206,
+      "totalDownloads": 208,
       "latestVersion": "1.0.0"
     },
     {
       "id": "Cerbi.Signatures.Soc2",
-      "totalDownloads": 204,
+      "totalDownloads": 206,
       "latestVersion": "1.0.0"
     },
     {
       "id": "Cerbi.Signatures.Observability",
-      "totalDownloads": 202,
+      "totalDownloads": 205,
       "latestVersion": "1.0.0"
     },
     {
       "id": "Cerbi.Signatures.Ferpa",
-      "totalDownloads": 195,
+      "totalDownloads": 197,
       "latestVersion": "1.0.0"
     },
     {
       "id": "Cerbi.Signatures.Pii",
-      "totalDownloads": 194,
+      "totalDownloads": 196,
       "latestVersion": "1.0.0"
     },
     {
       "id": "CerbiStream.Gcp",
-      "totalDownloads": 185,
-      "latestVersion": "3.0.1"
-    },
-    {
-      "id": "CerbiStream.OpenTelemetry",
-      "totalDownloads": 178,
+      "totalDownloads": 189,
       "latestVersion": "3.0.1"
     },
     {
       "id": "CerbiStream.ApplicationInsights",
-      "totalDownloads": 177,
+      "totalDownloads": 180,
+      "latestVersion": "3.0.1"
+    },
+    {
+      "id": "CerbiStream.OpenTelemetry",
+      "totalDownloads": 179,
       "latestVersion": "3.0.1"
     },
     {
       "id": "CerbiStream.Aws",
-      "totalDownloads": 173,
+      "totalDownloads": 177,
       "latestVersion": "3.0.1"
     },
     {
       "id": "CerbiStream.RabbitMQ",
-      "totalDownloads": 173,
+      "totalDownloads": 176,
       "latestVersion": "3.0.1"
     },
     {
       "id": "CerbiStream.Azure",
-      "totalDownloads": 171,
+      "totalDownloads": 173,
       "latestVersion": "3.0.1"
     },
     {
       "id": "CerbiStream.Datadog",
-      "totalDownloads": 170,
+      "totalDownloads": 172,
       "latestVersion": "3.0.1"
     }
   ],
   "weeklyTrend": [
     {
-      "date": "2026-10-01",
+      "date": "2026-10-02",
       "totalDownloads": 102173
     },
     {
-      "date": "2026-10-08",
+      "date": "2026-10-09",
       "totalDownloads": 102173
     },
     {
-      "date": "2026-10-15",
+      "date": "2026-10-16",
       "totalDownloads": 102173
     },
     {
-      "date": "2026-10-22",
-      "totalDownloads": 102173
+      "date": "2026-10-23",
+      "totalDownloads": 105310
     },
     {
-      "date": "2026-10-29",
-      "totalDownloads": 106141
+      "date": "2026-10-30",
+      "totalDownloads": 106220
     },
     {
-      "date": "2026-11-05",
-      "totalDownloads": 106886
+      "date": "2026-11-06",
+      "totalDownloads": 106932
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-11-13",
       "totalDownloads": 107449
     },
     {
-      "date": "2026-11-19",
-      "totalDownloads": 107932
+      "date": "2026-11-20",
+      "totalDownloads": 108050
     },
     {
-      "date": "2026-11-26",
-      "totalDownloads": 109096
+      "date": "2026-11-27",
+      "totalDownloads": 109459
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "totalDownloads": 109827
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "totalDownloads": 109827
     },
     {
-      "date": "2026-12-17",
-      "totalDownloads": 115789
+      "date": "2026-12-18",
+      "totalDownloads": 116239
     },
     {
-      "date": "2026-12-24",
-      "totalDownloads": 117428
+      "date": "2026-12-25",
+      "totalDownloads": 117514
     },
     {
-      "date": "2026-12-29",
-      "totalDownloads": 118882
+      "date": "2026-12-30",
+      "totalDownloads": 119013
     }
   ]
 }
