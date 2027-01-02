@@ -84,6 +84,12 @@ async function searchPackages(searchBase, query) {
   return all;
 }
 
+function dayTotalDownloads(raw) {
+  return (raw.packages ?? [])
+    .filter(p => p.found && !blocklist.has(String(p.id).toLowerCase()))
+    .reduce((sum, p) => sum + (p.totalDownloads ?? 0), 0);
+}
+
 // ---- build trend from historical daily files ----
 function buildTrend(dailyDir) {
   const trend = [];
@@ -97,10 +103,7 @@ function buildTrend(dailyDir) {
   for (let i = 0; i < recent.length; i += 7) {
     try {
       const raw = JSON.parse(fs.readFileSync(path.join(dailyDir, recent[i]), "utf8"));
-      const total = (raw.packages ?? [])
-        .filter(p => p.found && !blocklist.has(String(p.id).toLowerCase()))
-        .reduce((sum, p) => sum + (p.totalDownloads ?? 0), 0);
-      trend.push({ date: raw.dateUtc, totalDownloads: total });
+      trend.push({ date: raw.dateUtc, totalDownloads: dayTotalDownloads(raw) });
     } catch { /* skip corrupt files */ }
   }
 
@@ -110,10 +113,7 @@ function buildTrend(dailyDir) {
     if (!trend.some(t => t.date === lastDate)) {
       try {
         const raw = JSON.parse(fs.readFileSync(path.join(dailyDir, lastFile), "utf8"));
-        const total = (raw.packages ?? [])
-          .filter(p => p.found && !blocklist.has(String(p.id).toLowerCase()))
-          .reduce((sum, p) => sum + (p.totalDownloads ?? 0), 0);
-        trend.push({ date: raw.dateUtc, totalDownloads: total });
+        trend.push({ date: raw.dateUtc, totalDownloads: dayTotalDownloads(raw) });
       } catch { /* skip */ }
     }
   }
@@ -162,11 +162,7 @@ async function main() {
       id: p.id,
       found: true,
       totalDownloads: p.totalDownloads ?? 0,
-      latestVersion: p.version ?? "",
-      versions: (p.versions ?? []).map(v => ({
-        version: v.version,
-        downloads: v.downloads ?? 0
-      }))
+      latestVersion: p.version ?? ""
     });
   }
 
@@ -194,15 +190,6 @@ async function main() {
   const foundPackages = packages.filter(p => p.found);
   const totalDownloads = foundPackages.reduce((sum, p) => sum + p.totalDownloads, 0);
 
-  const topPackages = [...foundPackages]
-    .sort((a, b) => b.totalDownloads - a.totalDownloads)
-    .slice(0, 10)
-    .map(p => ({
-      id: p.id,
-      totalDownloads: p.totalDownloads,
-      latestVersion: p.latestVersion
-    }));
-
   const allPackages = [...foundPackages]
     .sort((a, b) => b.totalDownloads - a.totalDownloads)
     .map(p => ({
@@ -218,7 +205,6 @@ async function main() {
     asOf: dateStr,
     totalDownloads,
     packageCount: foundPackages.length,
-    topPackages,
     allPackages,
     weeklyTrend: trend
   };
